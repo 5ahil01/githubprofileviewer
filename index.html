@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Profile Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search-section">
+        <h1>GitHub Profile Viewer</h1>
+        <div class="search-container">
+          <input
+            type="text"
+            id="usernameInput"
+            placeholder="Enter GitHub username..."
+            autocomplete="off"
+          />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Loading profile...</p>
+      </div>
+
+      <div id="errorMessage" class="error-message hidden"></div>
+
+      <div id="profileCard" class="profile-card hidden">
+        <div class="profile-header">
+          <img id="avatar" class="avatar" src="" alt="Profile Avatar" />
+          <div class="profile-info">
+            <h2 id="name"></h2>
+            <p id="username" class="username"></p>
+            <p id="bio" class="bio"></p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span id="repositories" class="stat-number">0</span>
+            <span class="stat-label">Repositories</span>
+          </div>
+          <div class="stat-card">
+            <span id="followers" class="stat-number">0</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat-card">
+            <span id="following" class="stat-number">0</span>
+            <span class="stat-label">Following</span>
+          </div>
+        </div>
+
+        <div class="details">
+          <div id="locationDetail" class="detail-item hidden">
+            <span class="detail-icon">📍</span>
+            <span id="location" class="detail-text"></span>
+          </div>
+          <div id="companyDetail" class="detail-item hidden">
+            <span class="detail-icon">🏢</span>
+            <span id="company" class="detail-text"></span>
+          </div>
+          <div id="blogDetail" class="detail-item hidden">
+            <span class="detail-icon">🔗</span>
+            <a id="blog" class="detail-text" href="" target="_blank"></a>
+          </div>
+          <div id="emailDetail" class="detail-item hidden">
+            <span class="detail-icon">📧</span>
+            <span id="email" class="detail-text"></span>
+          </div>
+          <div id="joinedDetail" class="detail-item">
+            <span class="detail-icon">📅</span>
+            <span id="joined" class="detail-text"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
